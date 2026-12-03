@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>合页 DocBind｜把散页，装订成一本。</title>
+  <meta name="description" content="合页 DocBind 是一个 Windows 桌面端 Word / PDF 文档合并器。拖入文件、排好顺序、一键装订；保留 Word 样式与图片，保留 PDF 书签，所有文件只在你的电脑处理。">
+  <meta name="theme-color" content="#F4EFE4">
+  <link rel="canonical" href="https://liuqiu111.github.io/docbind-site/">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preload" as="image" href="assets/feature-pdf.png">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="合页 DocBind">
+  <meta property="og:title" content="合页 DocBind｜把散页，装订成一本。">
+  <meta property="og:description" content="Windows 上的 Word / PDF 文档合并器。保留样式、图片、表格和书签，文件只在本机处理。">
+  <meta property="og:url" content="https://liuqiu111.github.io/docbind-site/">
+  <meta property="og:image" content="https://liuqiu111.github.io/docbind-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="合页 DocBind｜把散页，装订成一本。">
+  <meta name="twitter:description" content="Windows 上的 Word / PDF 文档合并器，免安装，开源，本地处理。">
+  <meta name="twitter:image" content="https://liuqiu111.github.io/docbind-site/assets/og-cover.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "合页 DocBind",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "softwareVersion": "1.0.1",
+    "description": "Windows 桌面端 Word / PDF 文档合并器，保留样式、图片、表格和 PDF 书签，本地处理。",
+    "url": "https://liuqiu111.github.io/docbind-site/",
+    "downloadUrl": "https://github.com/LIUQiu111/docbind/releases/latest",
+    "codeRepository": "https://github.com/LIUQiu111/docbind",
+    "license": "https://github.com/LIUQiu111/docbind/blob/main/LICENSE",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="合页 DocBind 首页">
+        <img src="assets/mark.png" width="30" height="30" alt="">
+        <span>合页 <b>DocBind</b></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#steps">怎么用</a>
+        <a href="#download">下载</a>
+        <a href="https://github.com/LIUQiu111/docbind" rel="noopener">GitHub</a>
+      </nav>
+      <a class="button button-small" href="#download">下载 Windows 版</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <h1>把散页，<br>装订成一本。<span class="seal-mark" aria-hidden="true">合</span></h1>
+        <p class="lead">Word、PDF 报告按你的顺序合成一份。样式、图片、表格、书签都留在原处，不用再来回复制粘贴。</p>
+        <div class="actions">
+          <a class="button" href="#download">下载 DocBind</a>
+          <a class="button button-ghost" href="https://github.com/LIUQiu111/docbind" rel="noopener">看源码</a>
+        </div>
+        <p class="small-note">Windows 10 / 11　·　免安装　·　开源 MIT</p>
+      </div>
+
+      <div class="hero-media">
+        <div class="bound-shot">
+          <div class="stitches" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <img src="assets/feature-pdf.png" width="1756" height="1119" alt="DocBind 主界面：四份 PDF 按顺序排列，右侧是输出设置与装订选项">
+        </div>
+        <p class="caption">实际界面。四份 PDF、十四页，顺序就是装订后的顺序。</p>
+      </div>
+    </section>
+
+    <section class="claims wrap" aria-label="核心特点">
+      <article>
+        <h2>Word 不会散架</h2>
+        <p>标题、正文样式、图片、表格都保留。需要分开的，每份文档从新页开始。</p>
+      </article>
+      <article>
+        <h2>PDF 书签还在</h2>
+        <p>原来的目录层级保留，每份文件再生成一个一级书签。长合集也找得到章节。</p>
+      </article>
+      <article>
+        <h2>文件不出本机</h2>
+        <p>没有上传、没有账号、没有云端队列。装订过程只读取你选中的文件。</p>
+      </article>
+    </section>
+
+    <section class="showcase wrap" id="features">
+      <header class="section-head" data-reveal>
+        <h2>一份文件，<br>两种装法。</h2>
+        <p>不是把页面硬拼在一起。Word 走 Word 的结构，PDF 走 PDF 的页面，各自保留自己最重要的东西。</p>
+      </header>
+
+      <div class="show-row" data-reveal>
+        <figure class="shot">
+          <img src="assets/feature-word.png" width="1756" height="1119" loading="lazy" alt="DocBind 的 Word 模式：三份 docx 文件，右侧开启每份之间另起一页">
+        </figure>
+        <div class="show-copy">
+          <span class="tag">Word</span>
+          <h3>标题、图片、表格，都留在原位</h3>
+          <p>按顺序合并多份 .docx，不用先转成 PDF。每份文档之间可以另起一页，适合报告、实验、周报合集。</p>
+          <ul class="ticks">
+            <li>保留标题与正文样式</li>
+            <li>图片、表格随文档一起搬过去</li>
+            <li>可选“每份之间另起一页”</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="show-row reverse" data-reveal>
+        <figure class="shot">
+          <img src="assets/feature-pdf.png" width="1756" height="1119" loading="lazy" alt="DocBind 的 PDF 模式：四份 PDF，右侧开启生成 PDF 书签">
+        </figure>
+        <div class="show-copy">
+          <span class="tag">PDF</span>
+          <h3>页面、链接、书签，按顺序收好</h3>
+          <p>把分散的 PDF 合成一本，原有页面和链接不动。每一份文件生成一个一级书签，原来的目录挂在下面。</p>
+          <ul class="ticks">
+            <li>保留原页面与链接</li>
+            <li>按文件名生成一级书签</li>
+            <li>保留已有的多级目录</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="show-row" data-reveal>
+        <figure class="shot">
+          <img src="assets/feature-done.png" width="1756" height="1119" loading="lazy" alt="DocBind 装订完成：显示已装订，可直接打开文件或所在文件夹">
+        </figure>
+        <div class="show-copy">
+          <span class="tag">完成</span>
+          <h3>装订完，文件就在你选的位置</h3>
+          <p>先写临时文件并校验页数，成功后才替换目标文件。同名文件会先问你，不会悄悄覆盖。</p>
+          <ul class="ticks">
+            <li>原子写入，失败不破坏原文件</li>
+            <li>完成后可直接打开成品</li>
+            <li>进度、取消、错误提示都在界面上</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" id="steps">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2>装订只需要三步</h2>
+          <p>没有工程概念，也不用先学一套文件管理方法。</p>
+        </header>
+        <ol class="step-list">
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true">一</span>
+            <h3>把文件放进来</h3>
+            <p>拖入 .docx 或 .pdf，一次可以加多份，也可以直接选一整个文件夹。</p>
+          </li>
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true">二</span>
+            <h3>排成你要的顺序</h3>
+            <p>用 ↑ ↓ 调整。列表从上到下，就是成品里的先后顺序。</p>
+          </li>
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true">三</span>
+            <h3>按下开始装订</h3>
+            <p>确认文件名和保存位置。装订完成后，原始文件一份都不会被改动。</p>
+          </li>
+        </ol>
+        <div class="steps-shot" data-reveal>
+          <img src="assets/feature-empty.png" width="1756" height="1119" loading="lazy" alt="DocBind 空白状态：中间是拖放区，右侧是输出设置">
+        </div>
+      </div>
+    </section>
+
+    <section class="download wrap" id="download">
+      <div class="download-panel" data-reveal>
+        <div>
+          <span class="version">v1.0.1 · Windows 64 位</span>
+          <h2>拿回去，装订你的下一份报告。</h2>
+          <p class="download-note">免安装压缩包，解压后双击 <code>DocBind.exe</code>。不需要 Python，也不需要 Office。</p>
+          <div class="actions">
+            <a class="button button-light" href="https://github.com/LIUQiu111/docbind/releases/download/v1.0.1/DocBind-1.0.1-win64.zip">下载 DocBind</a>
+            <a class="button button-outline" href="https://github.com/LIUQiu111/docbind/releases/latest" rel="noopener">所有版本</a>
+          </div>
+          <div class="checksum">
+            <span>SHA256</span>
+            <code id="sha">79A0C787440F0F04AAFB6831D69B64F631DADF23B44610656A79F4F9DCC55476</code>
+            <button type="button" id="copy-sha" aria-label="复制 SHA256 校验值">复制</button>
+          </div>
+        </div>
+        <div class="download-seal" aria-hidden="true">合页</div>
+      </div>
+      <p class="smart-note">首次运行如遇 Windows SmartScreen，点“更多信息 → 仍要运行”。程序未签名，但源码和构建脚本都在 GitHub 上。</p>
+    </section>
+
+    <section class="faq wrap" aria-labelledby="faq-title">
+      <h2 id="faq-title">常见问题</h2>
+      <details>
+        <summary>Word 和 PDF 可以混在一起装订吗？</summary>
+        <p>不能直接混装。请把 Word 和 PDF 分成两批。两者结构不同，硬转格式会丢样式或书签。</p>
+      </details>
+      <details>
+        <summary>需要安装 Office 或 WPS 吗？</summary>
+        <p>不需要。DocBind 自己读写 .docx 和 PDF。复杂浮动对象最终由 Word/WPS 打开时重排，这是格式本身的边界。</p>
+      </details>
+      <details>
+        <summary>文件会上传到服务器吗？</summary>
+        <p>不会。合并、校验、写文件都在这台 Windows 电脑上完成。官网只是介绍和下载页。</p>
+      </details>
+      <details>
+        <summary>为什么安装包有一百多 MB？</summary>
+        <p>里面打包了 PDF 渲染、Word 处理和图形界面所需的运行库，所以不需要你另外安装 Python 或依赖。</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/mark.png" width="24" height="24" alt="">
+        <span>合页 DocBind</span>
+      </div>
+      <p>本地装订，少一次复制粘贴。</p>
+      <div class="footer-links">
+        <a href="https://github.com/LIUQiu111/docbind" rel="noopener">GitHub</a>
+        <a href="https://github.com/LIUQiu111/docbind/blob/main/LICENSE" rel="noopener">MIT 许可证</a>
+        <a href="https://github.com/LIUQiu111/docbind/releases" rel="noopener">Release</a>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> DocBind contributors</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
