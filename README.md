@@ -2,7 +2,7 @@
 
 合页 DocBind 的静态官网，部署在 GitHub Pages。
 
-- 线上地址：<https://liuqiu111.github.io/docbind-site/>
+- 线上地址：<https://docbind.chukai.cc/>
 - 主项目：<https://github.com/LIUQiu111/docbind>
 - 下载：<https://github.com/LIUQiu111/docbind/releases>
 
@@ -29,10 +29,10 @@ assets/             界面截图、OG 封面、图标
 
 ## 自定义域名
 
-如果绑定二级域名（例如 `docbind.example.com`），在仓库 Settings → Pages → Custom domain 填入域名，并在 DNS 添加：
+当前绑定 `docbind.chukai.cc`，由根目录 `CNAME` 文件固定。Cloudflare DNS 记录：
 
 ```
-CNAME  docbind  liuqiu111.github.io
+CNAME  docbind  liuqiu111.github.io  (DNS only)
 ```
 
-开启 Enforce HTTPS 即可。GitHub Pages 仓库根目录也可以放 `CNAME` 文件固定域名。
+GitHub Pages 已开启 HTTPS。若更换域名，同步修改 `CNAME`、canonical、OG、`robots.txt` 和 `sitemap.xml`，再在 Pages 里重新验证。

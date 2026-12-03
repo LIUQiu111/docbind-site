@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://liuqiu111.github.io/docbind-site/sitemap.xml
+Sitemap: https://docbind.chukai.cc/sitemap.xml
